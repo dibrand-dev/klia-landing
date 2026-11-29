@@ -124,9 +124,8 @@ Production: https://www.klia.com.ar
 - /api/revalidate también revalida /webinar y /webinar/[slug]
 
 ## Ultimos cambios
-_Actualizado el 2026-11-28_
+_Actualizado el 2026-11-29_
 
 ```
-5e3dabb feat: link Centro de ayuda del footer a /faq
-97d28fd docs: CLAUDE.md - commits del dia 2026-11-27
+478e064 docs: CLAUDE.md - commits del dia 2026-11-28
 ```
