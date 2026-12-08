@@ -1,7 +1,7 @@
-# KLIA — Landing
+# Klia — Landing
 
 ## Project
-Institutional website for KLIA.
+Institutional website for Klia.
 Repository: dibrand-dev/klia-landing
 Production: https://www.klia.com.ar
 
@@ -15,6 +15,7 @@ Production: https://www.klia.com.ar
 - GTM: GTM-NRJKS2G7 (in <head> via dangerouslySetInnerHTML)
 
 ## Key rules
+- Brand name is "Klia" (not "KLIA") — use this casing in all copy, metadata and JSON-LD. Normalized across the whole landing on 2026-11-26 (commit 29c5ed9); only exceptions left on purpose: a CSS comment (prueba-gratis/cro.css), a code comment (sobre-klia/SobreContent.tsx), and the PRODID of the webinars .ics file (lib/webinars/utils.ts) — none of those are user-visible text
 - Always run `npm run build` before committing
 - Never modify these existing pages: /terminos, /privacidad
 - /precios CAN be modified — it's dynamic from Supabase
