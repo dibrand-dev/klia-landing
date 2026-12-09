@@ -125,8 +125,8 @@ Production: https://www.klia.com.ar
 - /api/revalidate también revalida /webinar y /webinar/[slug]
 
 ## Ultimos cambios
-_Actualizado el 2026-11-29_
+_Actualizado el 2026-12-09_
 
 ```
-478e064 docs: CLAUDE.md - commits del dia 2026-11-28
+d5d42c5 docs: aclarar en CLAUDE.md que la marca es Klia, no KLIA
 ```
