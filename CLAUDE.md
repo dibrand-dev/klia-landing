@@ -125,8 +125,9 @@ Production: https://www.klia.com.ar
 - /api/revalidate también revalida /webinar y /webinar/[slug]
 
 ## Ultimos cambios
-_Actualizado el 2026-12-09_
+_Actualizado el 2026-12-10_
 
 ```
-d5d42c5 docs: aclarar en CLAUDE.md que la marca es Klia, no KLIA
+0b57e54 fix: asignar hook ready de Zoho SalesIQ en chat-soporte
+95c8920 feat: página aislada para chat de soporte
 ```
