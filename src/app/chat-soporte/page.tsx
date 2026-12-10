@@ -12,7 +12,7 @@ interface ChatContexto {
 }
 
 interface ZohoSalesIq {
-  ready: (cb: () => void) => void
+  ready?: () => void
   visitor: {
     name: (v: string) => void
     email: (v: string) => void
@@ -62,8 +62,8 @@ export default function ChatSoportePage() {
     window.addEventListener('message', handleMessage)
 
     w.$zoho = w.$zoho || {}
-    w.$zoho.salesiq = w.$zoho.salesiq || { ready: function () {} }
-    w.$zoho.salesiq.ready?.(function () {
+    w.$zoho.salesiq = w.$zoho.salesiq || {}
+    w.$zoho.salesiq.ready = function () {
       readyRef.current = true
       aplicarContexto()
       const floatwindow = w.$zoho?.salesiq?.floatwindow
@@ -74,7 +74,7 @@ export default function ChatSoportePage() {
         window.parent.postMessage({ type: 'klia-chat', open: false }, PARENT_ORIGIN)
       })
       window.parent.postMessage({ type: 'klia-chat-ready' }, PARENT_ORIGIN)
-    })
+    }
 
     const script = document.createElement('script')
     script.id = 'zsiqscript'
