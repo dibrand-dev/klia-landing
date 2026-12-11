@@ -10,27 +10,27 @@ const ITEMS = [
   },
   {
     q: '¿Qué pasa con mi información clínica? ¿Es segura?',
-    a: 'Sí. Cifrado de extremo a extremo, backups encriptados en Argentina y cumplimiento estricto de la Ley 25.326 de Protección de Datos Personales. Vos sos dueño de tu información: la podés exportar o eliminar cuando quieras.',
+    a: 'Sí. Los datos viajan y se guardan cifrados, cada profesional accede solo a sus propios pacientes y la base está inscripta ante la AAIP según la Ley 25.326 de Protección de Datos Personales.',
   },
   {
     q: '¿Cómo funciona el cobro con Mercado Pago?',
-    a: 'Generás un QR dinámico o un link de pago de forma inmediata. El paciente paga desde su celular y vos ves la acreditación al instante. Tenemos tasa preferencial Klia: la más baja del mercado para profesionales independientes.',
+    a: 'Conectás tu propia cuenta de Mercado Pago y generás un link de pago. El paciente paga desde su celular y el dinero va directo a tu cuenta, sin que Klia intermedie. Disponible desde el plan Profesional.',
   },
   {
-    q: '¿Los informes con IA están aprobados para uso clínico?',
-    a: 'Klia genera borradores siguiendo el formato de tu colegio profesional. Vos editás y firmás antes de archivar — el informe final siempre es tuyo. Trabajamos con un modelo afinado en lenguaje terapéutico, no IA genérica.',
+    q: '¿Los informes con IA reemplazan mi criterio profesional?',
+    a: 'No. Klia redacta un borrador a partir de tus notas clínicas. Vos lo revisás, lo editás y lo firmás: el informe final siempre es tuyo.',
   },
   {
     q: '¿Puedo migrar desde mi sistema actual?',
-    a: 'Sí. Importamos pacientes, agenda y plantillas desde Excel, Google Calendar, Doctoralia y la mayoría de sistemas habituales. La migración es gratis y la hace nuestro equipo, sin que muevas un dedo.',
+    a: 'Si tenés tus pacientes en Excel, CSV o Google Sheets, el equipo de soporte se encarga de la importación sin costo adicional. Para iniciar el proceso escribí a soporte@klia.com.ar.',
   },
   {
     q: '¿Funciona si trabajo en clínica con varios profesionales?',
-    a: 'Klia tiene plan multi-profesional con roles, agendas compartidas y reportes consolidados. Cada uno mantiene su espacio privado, y la coordinación tiene visibilidad de todo el equipo.',
+    a: 'Hoy cada cuenta de Klia corresponde a un profesional. En el plan Premium podés sumar asistentes para ayudarte con la gestión, sin acceso a tu historial de notas.',
   },
   {
     q: '¿Cuánto cuesta? ¿Hay permanencia?',
-    a: 'Sin permanencia, sin tarjeta para empezar y 21 días gratis. Los planes para clínicas escalan según cantidad de profesionales — escribinos y armamos uno a medida.',
+    a: 'Sin permanencia, sin tarjeta para empezar y con 21 días gratis. Los planes vigentes están en la página de precios.',
   },
 ]
 
