@@ -36,10 +36,15 @@ export default async function HomePage() {
         name: `Plan ${p.nombre}`,
         price: String(p.precio_mensual),
         priceCurrency: 'ARS',
-        priceValidUntil: '2026-12-31',
         availability: 'https://schema.org/InStock',
       }))
     : []
+  const detallePlanes = planes
+    ?.map((p) => `${p.nombre} $${p.precio_mensual.toLocaleString('es-AR')}`)
+    .join(', ')
+  const respuestaPrecio = detallePlanes
+    ? `Los planes mensuales en pesos son: ${detallePlanes}. Hay 21 días de prueba gratis, sin tarjeta.`
+    : 'Los planes vigentes están en la página de precios.'
   return (
     <>
       <RevealObserver />
@@ -93,7 +98,7 @@ export default async function HomePage() {
                   { '@type': 'Question', name: '¿Tengo que preparar algo antes de cada sesión?', acceptedAnswer: { '@type': 'Answer', text: 'No. Klia organiza automáticamente los turnos del día y genera resúmenes clínicos con IA antes de cada sesión, sin que tengas que configurar nada.' } },
                   { '@type': 'Question', name: '¿Qué pasa con mi información clínica? ¿Es segura?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Los datos viajan y se guardan cifrados, cada profesional accede solo a sus propios pacientes y la base está inscripta ante la AAIP según la Ley 25.326 de Protección de Datos Personales.' } },
                   { '@type': 'Question', name: '¿Cómo funciona el cobro con Mercado Pago?', acceptedAnswer: { '@type': 'Answer', text: 'Conectás tu propia cuenta de Mercado Pago y generás un link de pago. El paciente paga desde su celular y el dinero va directo a tu cuenta, sin que Klia intermedie. Disponible desde el plan Profesional.' } },
-                  { '@type': 'Question', name: '¿Cuánto cuesta Klia?', acceptedAnswer: { '@type': 'Answer', text: 'Klia tiene tres planes: Esencial ($15.000/mes), Profesional ($28.000/mes) y Premium ($48.000/mes). Todos incluyen 21 días de prueba gratis sin tarjeta de crédito.' } },
+                  { '@type': 'Question', name: '¿Cuánto cuesta Klia?', acceptedAnswer: { '@type': 'Answer', text: respuestaPrecio } },
                   { '@type': 'Question', name: '¿Funciona para médicos además de psicólogos?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Klia está diseñado para todas las especialidades de salud: psicólogos, médicos clínicos, kinesiólogos, nutricionistas, odontólogos y más.' } },
                   { '@type': 'Question', name: '¿Los recordatorios por WhatsApp reducen las inasistencias a turnos médicos?', acceptedAnswer: { '@type': 'Answer', text: 'La evidencia clínica muestra que los recordatorios por WhatsApp reducen entre un 20 % y un 25 % las inasistencias. Klia envía un recordatorio automático por WhatsApp y correo antes de cada turno, y permite que el paciente confirme o cancele con anticipación.' } },
                   { '@type': 'Question', name: '¿Cómo funcionan los recordatorios de turnos en Klia?', acceptedAnswer: { '@type': 'Answer', text: 'Klia envía un recordatorio automático 24 horas antes de cada turno por WhatsApp y correo, desde un número verificado de Klia, sin configuración adicional. El paciente puede confirmar o cancelar directamente desde el mensaje.' } },

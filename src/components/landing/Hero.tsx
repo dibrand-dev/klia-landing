@@ -12,7 +12,6 @@ const MARQUEE_ITEMS = [
   'WhatsApp · Recordatorios',
   'Historia clínica digital',
   'Reportes contables',
-  'Multi-profesional',
 ]
 
 export default function Hero() {
