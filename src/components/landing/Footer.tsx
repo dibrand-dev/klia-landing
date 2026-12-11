@@ -11,7 +11,7 @@ const COLS = [
   },
   {
     title: 'Soluciones',
-    links: ['Para psicólogos', 'Para kinesiólogos', 'Para nutricionistas', 'Para oftalmólogos', 'Para equipos médicos'],
+    links: ['Para psicólogos', 'Para kinesiólogos', 'Para nutricionistas', 'Para oftalmólogos', 'Para odontólogos', 'Para equipos médicos'],
   },
   {
     title: 'Recursos',
@@ -41,6 +41,8 @@ function getLinkHref(link: string): string {
       return '/kinesiologos'
     case 'Para oftalmólogos':
       return '/oftalmologos'
+    case 'Para odontólogos':
+      return '/odontologos'
     case 'Para equipos médicos':
       return '/equipos-medicos'
     case 'Para nutricionistas':
@@ -86,7 +88,7 @@ export default function Footer() {
                   {col.title}
                 </div>
                 {col.links.map((link) =>
-                  link === 'Webinars' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Centro de ayuda' ? (
+                  link === 'Webinars' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
                     <Link
                       key={link}
                       href={getLinkHref(link)}
