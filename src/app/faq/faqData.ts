@@ -49,7 +49,7 @@ export const FAQ_BLOCKS: FaqBlockData[] = [
     questions: [
       {
         q: '¿Cuánto cuesta Klia?',
-        a: 'Hay tres planes: Esencial a $15.000 ARS/mes, Profesional a $28.000 ARS/mes y Premium a $48.000 ARS/mes. Los precios se ajustan por inflación. Si pagás anual, pagás 10 meses y usás 12.',
+        a: 'Hay tres planes: Esencial a $15.000 ARS/mes, Profesional a $28.000 ARS/mes y Premium a $48.000 ARS/mes. Los precios se ajustan por inflación. Si pagás anual, pagás 11 meses y usás 12.',
       },
       {
         q: '¿Qué plan me conviene?',
