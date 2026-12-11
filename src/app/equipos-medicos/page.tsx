@@ -259,7 +259,7 @@ export default async function EquiposMedicosPage() {
                   </div>
                   <div className="nutri-meal">
                     <div style={{ minWidth: 0 }}>
-                      <div className="nutri-meal-name">Notas clínicas</div>
+                      <div className="nutri-meal-name">Historia clínica</div>
                       <div className="nutri-meal-detail">Sin acceso</div>
                     </div>
                   </div>
