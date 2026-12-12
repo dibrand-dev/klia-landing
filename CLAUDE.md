@@ -125,9 +125,21 @@ Production: https://www.klia.com.ar
 - /api/revalidate también revalida /webinar y /webinar/[slug]
 
 ## Ultimos cambios
-_Actualizado el 2026-12-10_
+_Actualizado el 2026-12-12_
 
 ```
-0b57e54 fix: asignar hook ready de Zoho SalesIQ en chat-soporte
-95c8920 feat: página aislada para chat de soporte
+3d5e54e fix: quitar import sin uso que rompía el lint en atenciones-del-dia
+4c5b3f6 feat: página del módulo Atenciones del Día con SEO/GEO/AEO, footer, producto y sitemap
+5bd792d fix: aclarar plan de certificados de asistencia en landing de kinesiólogos
+6db00fd feat: landing de odontólogos con SEO/GEO/AEO, footer y sitemap
+8459509 feat: landing para oftalmólogos con link en footer y sitemap
+dd426cb fix: texto de historia clínica en landing de equipos médicos
+2e72122 feat: landing para equipos médicos con link en footer y sitemap
+afa6690 feat: landing para kinesiólogos con link en footer y sitemap
+1a26612 fix: actualizar link de TikTok en el footer
+9c10566 fix: quitar de /precios el aviso de recordatorios que no está en el diseño
+2e0b1a7 fix: corregir texto del plan anual en la FAQ (11 meses por 12)
+c73375a fix: quitar oferta multi-profesional y precios fijos en la home
+eee3921 fix: corregir afirmaciones en las FAQ de la home
+ef5583a feat: landing para psicólogos en /psicologos
 ```
