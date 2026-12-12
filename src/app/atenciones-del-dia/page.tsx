@@ -5,7 +5,7 @@ import AtencionesCta from './AtencionesCta'
 import { getPlanes } from '@/lib/planes'
 import {
   IconChart, IconShare, IconCalendarGreen, IconWallet,
-  IconMic, IconReceipt, IconCheckSmall,
+  IconReceipt, IconCheckSmall,
 } from '../nutricionistas/nutri-icons'
 // Mismo diseño que /nutricionistas: se reutilizan sus estilos
 import '../nutricionistas/nutricionistas.css'
