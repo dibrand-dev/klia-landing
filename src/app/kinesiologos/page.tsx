@@ -297,7 +297,7 @@ export default async function KinesiologosPage() {
                 <ul className="nutri-list">
                   <CheckItem>Formatos para IOMA, Hospital Italiano, OMINT, OSPETELCO y Choferes de Camiones</CheckItem>
                   <CheckItem>Si la obra social exige firma a mano, la planilla sale lista para firmar en papel</CheckItem>
-                  <CheckItem>Certificados de asistencia en PDF</CheckItem>
+                  <CheckItem>Certificados de asistencia en PDF, desde el plan Profesional</CheckItem>
                   <CheckItem>Planillas desde el plan Profesional</CheckItem>
                 </ul>
               </div>
