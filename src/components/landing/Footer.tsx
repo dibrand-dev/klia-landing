@@ -35,6 +35,8 @@ function getLinkHref(link: string): string {
       return '/faq'
     case 'Webinars':
       return '/webinar'
+    case 'Atenciones del Día':
+      return '/atenciones-del-dia'
     case 'Para psicólogos':
       return '/psicologos'
     case 'Para kinesiólogos':
@@ -88,7 +90,7 @@ export default function Footer() {
                   {col.title}
                 </div>
                 {col.links.map((link) =>
-                  link === 'Webinars' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
+                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
                     <Link
                       key={link}
                       href={getLinkHref(link)}

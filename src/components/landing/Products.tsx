@@ -24,6 +24,7 @@ const TABS: {
     body: 'Visualizá todos los turnos del día en orden cronológico y generá un resumen clínico con IA antes de cada sesión. La IA se adapta automáticamente a tu especialidad — psicología, kinesiología, pediatría y más.',
     bullets: ['Turnos del día ordenados por horario', 'Resumen clínico con IA pre-sesión', 'Adaptación automática por especialidad', 'Vista rápida del historial del paciente'],
     accentColor: '#5B6CF9',
+    href: '/atenciones-del-dia',
   },
   {
     id: 'mp',
