@@ -96,6 +96,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     },
     {
+      url: 'https://www.klia.com.ar/agenda-inteligente',
+      lastModified: new Date('2026-12-13'),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://www.klia.com.ar/informes-con-ia',
       lastModified: new Date('2026-12-13'),
       changeFrequency: 'monthly',

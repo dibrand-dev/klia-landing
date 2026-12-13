@@ -55,9 +55,10 @@ const TABS: {
     label: 'Agenda inteligente',
     Icon: Calendar,
     title: 'Una agenda que entiende tu práctica.',
-    body: 'Visualizá tu semana de un vistazo, evitá conflictos automáticamente y sincronizá con Google Calendar. Todo en un solo lugar.',
-    bullets: ['Vistas día, semana y mes', 'Sincronización Google Calendar', 'Videollamadas con Meet automático', 'Turnos recurrentes y entrevistas'],
+    body: 'Visualizá tu semana de un vistazo, recibí un aviso cuando un horario se superpone y sincronizá con Google Calendar. Todo en un solo lugar.',
+    bullets: ['Vistas día, semana y mes', 'Sincronización con Google Calendar', 'Videollamadas con enlace de Meet', 'Turnos recurrentes y entrevistas'],
     accentColor: '#3D9C6B',
+    href: '/agenda-inteligente',
   },
   {
     id: 'nutricion',

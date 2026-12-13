@@ -39,6 +39,8 @@ function getLinkHref(link: string): string {
       return '/cobros-mercado-pago'
     case 'Informes con IA':
       return '/informes-con-ia'
+    case 'Agenda inteligente':
+      return '/agenda-inteligente'
     case 'Atenciones del Día':
       return '/atenciones-del-dia'
     case 'Para psicólogos':
@@ -94,7 +96,7 @@ export default function Footer() {
                   {col.title}
                 </div>
                 {col.links.map((link) =>
-                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Cobros Mercado Pago' || link === 'Informes con IA' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
+                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Cobros Mercado Pago' || link === 'Informes con IA' || link === 'Agenda inteligente' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
                     <Link
                       key={link}
                       href={getLinkHref(link)}
