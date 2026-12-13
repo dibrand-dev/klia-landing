@@ -39,7 +39,7 @@ function getFaqs(precios: string) {
     { q: '¿Puedo ver qué se le hizo antes a una pieza?', a: 'Sí. Al elegir una pieza, Klia muestra la última intervención registrada en ella, con la prestación y el mes y año.' },
     { q: '¿Cómo funciona el odontograma de Klia?', a: 'Es un selector de las piezas permanentes con numeración FDI, dividido en sus cuatro cuadrantes. Marcás las piezas tratadas en cada turno. No es un odontograma gráfico del estado dental y no arma presupuestos.' },
     { q: '¿Puedo imprimir o exportar la historia clínica?', a: 'Sí. La historia clínica se exporta e imprime con una fila por pieza tratada, con sus caras y la prestación.' },
-    { q: '¿Puedo guardar radiografías y estudios del paciente?', a: 'Sí, desde el plan Profesional. Subís archivos PDF, JPG o PNG a la ficha del paciente y se guardan en tu Google Drive.' },
+    { q: '¿Puedo guardar radiografías y estudios del paciente?', a: 'Sí, en todos los planes. Subís archivos PDF, JPG o PNG a la ficha del paciente y se guardan en tu Google Drive.' },
     { q: '¿Mis pacientes pueden reservar turno online?', a: 'Sí. Klia te da una página de reservas con tu propio link, donde el paciente elige sede, servicio, día y horario disponible. Desde el plan Profesional podés cobrar el turno con tu cuenta de Mercado Pago.' },
     { q: '¿Puedo crear mis propios servicios?', a: 'Sí, desde el plan Profesional. Cada tipo de turno tiene su nombre, duración y precio, por ejemplo una limpieza o un control.' },
     { q: '¿Puedo atender en más de un consultorio?', a: 'Sí. Cargás cada sede con sus horarios y la agenda las diferencia. La cantidad de sedes depende del plan.' },

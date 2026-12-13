@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Wallet, Brain, Calendar, Check, Apple, Chat } from '@/components/ui/Icons'
+import { Wallet, Brain, Calendar, Check, Apple, Chat, FileText } from '@/components/ui/Icons'
 
 type Bullet = string | { title: string; desc: string }
 
@@ -59,6 +59,16 @@ const TABS: {
     bullets: ['Vistas día, semana y mes', 'Sincronización con Google Calendar', 'Videollamadas con enlace de Meet', 'Turnos recurrentes y entrevistas'],
     accentColor: '#3D9C6B',
     href: '/agenda-inteligente',
+  },
+  {
+    id: 'historia',
+    label: 'Historia clínica',
+    Icon: FileText,
+    title: 'Toda la evolución del paciente, en un solo lugar.',
+    body: 'Notas clínicas por turno con el módulo de tu especialidad, dictado por voz y estudios en tu Google Drive. Y la historia completa, lista para imprimir.',
+    bullets: ['Notas con autoguardado de borrador', 'Módulo de registro propio por especialidad', 'Notas de voz con transcripción por IA', 'Archivos en tu Google Drive e impresión de la historia'],
+    accentColor: '#2F7FD0',
+    href: '/historia-clinica',
   },
   {
     id: 'nutricion',

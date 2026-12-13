@@ -44,7 +44,7 @@ function getFaqs(precios: string) {
     { q: '¿Puedo atender en más de un consultorio o clínica?', a: 'Sí. Cargás cada sede con sus horarios y la agenda las diferencia. La cantidad de sedes depende del plan.' },
     { q: '¿Puedo crear mis propios servicios?', a: 'Sí, desde el plan Profesional. Cada tipo de turno tiene su nombre, duración y precio.' },
     { q: '¿Qué es el resumen con IA de Atenciones del día?', a: 'Antes de cada consulta, Klia arma con inteligencia artificial un resumen del estado anterior del paciente. Está disponible desde el plan Profesional.' },
-    { q: '¿Puedo guardar estudios del paciente?', a: 'Sí, desde el plan Profesional. Subís archivos PDF, JPG o PNG a la ficha del paciente, por ejemplo campimetrías u OCT, y se guardan en tu Google Drive.' },
+    { q: '¿Puedo guardar estudios del paciente?', a: 'Sí, en todos los planes. Subís archivos PDF, JPG o PNG a la ficha del paciente, por ejemplo campimetrías u OCT, y se guardan en tu Google Drive.' },
     { q: '¿Cumple con la Ley 25.326 de protección de datos?', a: 'La base de datos de Klia está inscripta ante la AAIP según la Ley 25.326. Los datos viajan y se guardan cifrados.' },
     { q: '¿Cuánto cuesta Klia para oftalmólogos?', a: precios },
   ]
