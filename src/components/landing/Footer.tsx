@@ -7,7 +7,7 @@ import { Globe, Shield } from '@/components/ui/Icons'
 const COLS = [
   {
     title: 'Producto',
-    links: ['Atenciones del Día', 'Cobros Mercado Pago', 'Informes con IA', 'Agenda inteligente', 'Historia clínica', 'Facturación OS'],
+    links: ['Atenciones del Día', 'Cobros Mercado Pago', 'Informes con IA', 'Agenda inteligente', 'Historia clínica', 'Facturación OS', 'Cobros y deuda'],
   },
   {
     title: 'Soluciones',
@@ -41,6 +41,8 @@ function getLinkHref(link: string): string {
       return '/informes-con-ia'
     case 'Agenda inteligente':
       return '/agenda-inteligente'
+    case 'Cobros y deuda':
+      return '/cobros-y-deuda'
     case 'Facturación OS':
       return '/facturacion-obras-sociales'
     case 'Historia clínica':
@@ -102,7 +104,7 @@ export default function Footer() {
                   {col.title}
                 </div>
                 {col.links.map((link) =>
-                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Cobros Mercado Pago' || link === 'Informes con IA' || link === 'Agenda inteligente' || link === 'Historia clínica' || link === 'Facturación OS' || link === 'Prensa' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
+                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Cobros Mercado Pago' || link === 'Informes con IA' || link === 'Agenda inteligente' || link === 'Historia clínica' || link === 'Facturación OS' || link === 'Cobros y deuda' || link === 'Prensa' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
                     <Link
                       key={link}
                       href={getLinkHref(link)}
