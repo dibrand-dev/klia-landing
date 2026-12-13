@@ -35,6 +35,8 @@ function getLinkHref(link: string): string {
       return '/faq'
     case 'Webinars':
       return '/webinar'
+    case 'Cobros Mercado Pago':
+      return '/cobros-mercado-pago'
     case 'Atenciones del Día':
       return '/atenciones-del-dia'
     case 'Para psicólogos':
@@ -90,7 +92,7 @@ export default function Footer() {
                   {col.title}
                 </div>
                 {col.links.map((link) =>
-                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
+                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Cobros Mercado Pago' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
                     <Link
                       key={link}
                       href={getLinkHref(link)}

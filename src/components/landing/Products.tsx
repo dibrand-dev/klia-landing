@@ -31,13 +31,14 @@ const TABS: {
     label: 'Cobros Mercado Pago',
     Icon: Wallet,
     title: 'El paciente paga, Klia hace el resto.',
-    body: 'Compartí tu link de pago único o dejá que abonen en el momento exacto de reservar su turno. Sin planillas manuales, sin mensajes persecutorios y con conciliación inmediata en tu agenda.',
+    body: 'Generá un link de pago de Mercado Pago al agendar el turno o dejá que tus pacientes abonen al reservar online. El cobro se acredita directo en tu cuenta de Mercado Pago, sin ninguna comisión de Klia, y el turno se confirma solo cuando el pago se aprueba.',
     bullets: [
-      { title: 'Link de pago por WhatsApp', desc: 'Un enlace único y personalizado para enviarle a tus pacientes particulares en segundos. Simple para ellos, directo para vos.' },
-      { title: 'Pago integrado al reservar', desc: 'Tus pacientes abonan la sesión de forma manual en el mismo momento en que agendan su turno desde la plataforma.' },
-      { title: 'Conciliación automática', desc: "Olvidate de revisar el homebanking. En cuanto impacta el pago, Klia marca la sesión como 'Confirmada y Pagada' automáticamente en tu sistema." },
+      { title: 'Link de pago por turno', desc: 'Al agendar un turno individual con pago previo, Klia le envía al paciente un link de Mercado Pago por email, con el plazo de pago que definas.' },
+      { title: 'Reserva online con pago', desc: 'Con “Requiere pago para confirmar”, el turno se crea recién cuando el pago se aprueba. También podés ofrecer transferencia como alternativa.' },
+      { title: 'Cobro directo, sin comisión de Klia', desc: 'Vinculás tu propia cuenta de Mercado Pago y el dinero se acredita directamente en ella. Klia no cobra ningún tipo de comisión por esos cobros.' },
     ],
     accentColor: '#00B1EA',
+    href: '/cobros-mercado-pago',
   },
   {
     id: 'ia',

@@ -14,7 +14,7 @@ const ITEMS = [
   },
   {
     q: '¿Cómo funciona el cobro con Mercado Pago?',
-    a: 'Conectás tu propia cuenta de Mercado Pago y generás un link de pago. El paciente paga desde su celular y el dinero va directo a tu cuenta, sin que Klia intermedie. Disponible desde el plan Profesional.',
+    a: 'Vinculás tu propia cuenta de Mercado Pago y generás un link de pago por turno. El paciente paga desde su celular y el dinero se acredita directamente en tu cuenta: Klia no intermedia ni cobra ningún tipo de comisión por esos cobros. Disponible desde el plan Profesional.',
   },
   {
     q: '¿Los informes con IA reemplazan mi criterio profesional?',

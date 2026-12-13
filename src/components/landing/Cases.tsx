@@ -28,7 +28,7 @@ const CASES = [
   {
     tag: 'Nutrición & coaching',
     title: 'Sesiones a distancia',
-    body: 'Link de pago directo por WhatsApp, plan terapéutico digital y seguimiento entre sesiones sin papeleo.',
+    body: 'Link de pago de Mercado Pago por email, con cobro directo en tu cuenta, plan terapéutico digital y seguimiento entre sesiones sin papeleo.',
     stat: { v: '0', l: 'sesiones perdidas por cobro' },
     accent: '#C98A2C',
     tagBg: '#FFF1D6',
