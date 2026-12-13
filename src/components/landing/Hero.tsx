@@ -11,7 +11,7 @@ const MARQUEE_ITEMS = [
   'Agenda inteligente',
   'WhatsApp · Recordatorios',
   'Historia clínica digital',
-  'Reportes contables',
+  'Facturación a obras sociales',
 ]
 
 export default function Hero() {
