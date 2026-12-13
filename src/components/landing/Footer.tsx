@@ -15,7 +15,7 @@ const COLS = [
   },
   {
     title: 'Recursos',
-    links: ['Centro de ayuda', 'Blog'],
+    links: ['Centro de ayuda'],
   },
   {
     title: 'Empresa',
@@ -43,6 +43,8 @@ function getLinkHref(link: string): string {
       return '/agenda-inteligente'
     case 'Historia clínica':
       return '/historia-clinica'
+    case 'Prensa':
+      return '/prensa'
     case 'Atenciones del Día':
       return '/atenciones-del-dia'
     case 'Para psicólogos':
@@ -98,7 +100,7 @@ export default function Footer() {
                   {col.title}
                 </div>
                 {col.links.map((link) =>
-                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Cobros Mercado Pago' || link === 'Informes con IA' || link === 'Agenda inteligente' || link === 'Historia clínica' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
+                  link === 'Webinars' || link === 'Atenciones del Día' || link === 'Cobros Mercado Pago' || link === 'Informes con IA' || link === 'Agenda inteligente' || link === 'Historia clínica' || link === 'Prensa' || link === 'Para nutricionistas' || link === 'Para psicólogos' || link === 'Para kinesiólogos' || link === 'Para equipos médicos' || link === 'Para oftalmólogos' || link === 'Para odontólogos' || link === 'Centro de ayuda' ? (
                     <Link
                       key={link}
                       href={getLinkHref(link)}
