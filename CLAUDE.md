@@ -125,8 +125,14 @@ Production: https://www.klia.com.ar
 - /api/revalidate también revalida /webinar y /webinar/[slug]
 
 ## Ultimos cambios
-_Actualizado el 2026-12-13_
+_Actualizado el 2026-12-14_
 
 ```
-7f98e8a docs: CLAUDE.md - commits del dia 2026-12-12
+fc2aa29 feat: landing Cobros y deuda (/cobros-y-deuda) con footer y sitemap
+27d690e feat: landing Facturación OS (/facturacion-obras-sociales) con footer, Hero y sitemap
+d52843f feat: landing de Prensa con kit descargable, footer, sitemap y Blog oculto del footer
+f7c277e feat: landing Historia clínica con tab en la home, footer y sitemap; archivos del paciente en todos los planes
+6707517 feat: landing Agenda inteligente con footer, tab de Producto y sitemap
+a106966 feat: página del módulo Informes con IA (SEO/GEO/AEO), footer, producto y sitemap; corrección de textos en home
+d8a9089 feat: página del módulo Cobros con Mercado Pago (SEO/GEO/AEO), cobro directo sin comisión de Klia, corrección de textos en home, footer y sitemap
 ```
