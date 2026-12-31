@@ -3,6 +3,7 @@ import React from 'react';
 import Nav from '@/components/landing/Nav';
 import Footer from '@/components/landing/Footer';
 import { Icons, type IconName } from '@/components/Icons';
+import DemoCta from '@/components/landing/DemoCta';
 import './producto.css';
 
 export const metadata: Metadata = {
@@ -294,9 +295,7 @@ function CTAFinal() {
             <a href="https://app.klia.com.ar/registro" className="btn btn-coral">
               Empezar gratis <Icons.Arrow size={14} />
             </a>
-            <a href="https://wa.me/5491165939115" className="btn-ghost-light">
-              Hablar con ventas
-            </a>
+            <DemoCta location="cta_final" className="btn-ghost-light" />
           </div>
           <p style={{ marginTop: 24, fontSize: 13.5, color: 'rgba(255,255,255,.6)' }}>
             ¿Querés reducir las inasistencias? Conocé el{' '}

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Nav from '@/components/landing/Nav'
 import Footer from '@/components/landing/Footer'
 import EquiposCta from './EquiposCta'
+import DemoCta from '@/components/landing/DemoCta'
 import { getPlanes } from '@/lib/planes'
 import {
   IconChart, IconShare, IconCalendarGreen, IconWallet,
@@ -454,7 +455,10 @@ export default async function EquiposMedicosPage() {
                 El tiempo del equipo es para atender, <em className="serif-it" style={{ color: 'var(--coral)' }}>no para administrar.</em>
               </h2>
               <p className="nutri-cta-lead">Empezá con 21 días gratis, cada profesional con su cuenta.</p>
-              <EquiposCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</EquiposCta>
+              <div className="nutri-cta-row" style={{ justifyContent: 'center' }}>
+                <EquiposCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</EquiposCta>
+                <DemoCta location="cta_final" className="btn btn-lg btn-demo" />
+              </div>
             </div>
           </div>
         </section>

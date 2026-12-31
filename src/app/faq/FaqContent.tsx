@@ -3,6 +3,7 @@
 import { useState, useRef, useEffect } from 'react'
 import { Icons } from '@/components/Icons'
 import { FAQ_BLOCKS, type FaqBlockData, type FaqQuestion } from './faqData'
+import DemoCta from '@/components/landing/DemoCta'
 
 const PILLS = [
   { label: 'Antes de empezar', anchor: '#antes-de-empezar' },
@@ -159,9 +160,7 @@ function FaqCTA() {
             <a href="https://app.klia.com.ar/registro" className="btn btn-coral btn-lg">
               Empezar gratis <Icons.Arrow size={16} />
             </a>
-            <a href="mailto:hola@klia.com.ar" className="btn btn-ghost-light btn-lg">
-              Escribirnos
-            </a>
+            <DemoCta location="cta_final" className="btn btn-ghost-light btn-lg" />
           </div>
         </div>
       </div>

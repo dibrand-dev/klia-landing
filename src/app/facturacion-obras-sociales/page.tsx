@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Nav from '@/components/landing/Nav'
 import Footer from '@/components/landing/Footer'
 import FacturacionCta from './FacturacionCta'
+import DemoCta from '@/components/landing/DemoCta'
 import { getPlanes } from '@/lib/planes'
 import {
   IconChart, IconShare, IconCalendarGreen, IconWallet,
@@ -382,7 +383,10 @@ export default async function FacturacionOSPage() {
                 Menos planillas a mano, <em className="serif-it" style={{ color: 'var(--coral)' }}>más tiempo para tus pacientes.</em>
               </h2>
               <p className="nutri-cta-lead">Empezá con 21 días gratis y liquidá tu próximo mes en minutos.</p>
-              <FacturacionCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</FacturacionCta>
+              <div className="nutri-cta-row" style={{ justifyContent: 'center' }}>
+                <FacturacionCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</FacturacionCta>
+                <DemoCta location="cta_final" className="btn btn-lg btn-demo" />
+              </div>
             </div>
           </div>
         </section>

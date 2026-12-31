@@ -3,6 +3,7 @@
 import { useEffect } from 'react'
 import Image from 'next/image'
 import { Icons } from '@/components/Icons'
+import DemoCta from '@/components/landing/DemoCta'
 
 // ── Scroll reveal ─────────────────────────────────────────────────────────────
 export function useSobreReveal() {
@@ -298,9 +299,7 @@ function SobreCta() {
             <a href="https://app.klia.com.ar/registro" className="btn btn-coral btn-lg">
               Empezar gratis <Icons.Arrow size={16} />
             </a>
-            <a href="mailto:hola@klia.com.ar" className="btn-ghost-light">
-              Hablar con el equipo
-            </a>
+            <DemoCta location="cta_final" className="btn-ghost-light" />
           </div>
         </div>
       </div>

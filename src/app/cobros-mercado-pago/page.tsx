@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Nav from '@/components/landing/Nav'
 import Footer from '@/components/landing/Footer'
 import CobrosCta from './CobrosCta'
+import DemoCta from '@/components/landing/DemoCta'
 import { getPlanes } from '@/lib/planes'
 import {
   IconChart, IconShare, IconCalendarGreen, IconWallet,
@@ -433,7 +434,10 @@ export default async function CobrosMercadoPagoPage() {
                 Tu tiempo es para tus pacientes, <em className="serif-it" style={{ color: 'var(--coral)' }}>no para administrar.</em>
               </h2>
               <p className="nutri-cta-lead">Empezá con 21 días gratis y cobrá tus turnos sin perseguir a nadie.</p>
-              <CobrosCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</CobrosCta>
+              <div className="nutri-cta-row" style={{ justifyContent: 'center' }}>
+                <CobrosCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</CobrosCta>
+                <DemoCta location="cta_final" className="btn btn-lg btn-demo" />
+              </div>
             </div>
           </div>
         </section>

@@ -4,8 +4,9 @@ import Link from 'next/link'
 import Nav from '@/components/landing/Nav'
 import Footer from '@/components/landing/Footer'
 import { getPlanes } from '@/lib/planes'
-import { PrensaCta, DescargaLink, MailPrensa, CopiarTexto } from './PrensaClient'
+import { DescargaLink, MailPrensa, CopiarTexto } from './PrensaClient'
 import { IconCheckSmall } from '../nutricionistas/nutri-icons'
+import DemoCta from '@/components/landing/DemoCta'
 
 // Mismo diseño que /nutricionistas: se reutilizan sus estilos
 import '../nutricionistas/nutricionistas.css'
@@ -408,10 +409,10 @@ export default async function PrensaPage() {
               <h2 className="nutri-cta-title">
                 ¿Escribís sobre Klia? <em className="serif-it" style={{ color: 'var(--coral)' }}>Te ayudamos.</em>
               </h2>
-              <p className="nutri-cta-lead">Escribinos a hola@klia.com.ar con el asunto “Prensa Klia” y te respondemos. Si querés ver el producto, podés probarlo 21 días gratis.</p>
+              <p className="nutri-cta-lead">Escribinos a hola@klia.com.ar con el asunto “Prensa Klia” y te respondemos. Si querés ver el producto, podés agendar una demo.</p>
               <div className="nutri-cta-row" style={{ justifyContent: 'center' }}>
                 <MailPrensa location="cta_final" className="btn btn-coral btn-lg">Escribir a prensa</MailPrensa>
-                <PrensaCta source="cta_final" className="btn btn-ghost btn-lg" >Probar Klia gratis</PrensaCta>
+                <DemoCta location="cta_final" className="btn btn-lg btn-demo" />
               </div>
             </div>
           </div>

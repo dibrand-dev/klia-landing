@@ -3,6 +3,7 @@ import Nav from '@/components/landing/Nav'
 import Footer from '@/components/landing/Footer'
 import { Phone } from '@/components/ui/Icons'
 import NutriCta from './NutriCta'
+import DemoCta from '@/components/landing/DemoCta'
 import {
   IconBowl, IconChart, IconShare, IconCalendarGreen, IconWallet,
   IconMic, IconSparkle, IconReceipt, IconCheckSmall, IconSearch,
@@ -377,7 +378,10 @@ export default function NutricionistasPage() {
                 Dedicale tu tiempo a tus pacientes, <em className="serif-it" style={{ color: 'var(--coral)' }}>no a las planillas.</em>
               </h2>
               <p className="nutri-cta-lead">Empezá con 21 días gratis y armá tu primer plan alimentario hoy.</p>
-              <NutriCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</NutriCta>
+              <div className="nutri-cta-row" style={{ justifyContent: 'center' }}>
+                <NutriCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</NutriCta>
+                <DemoCta location="cta_final" className="btn btn-lg btn-demo" />
+              </div>
             </div>
           </div>
         </section>

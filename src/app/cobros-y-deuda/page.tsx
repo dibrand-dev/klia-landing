@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Nav from '@/components/landing/Nav'
 import Footer from '@/components/landing/Footer'
 import CobrosCta from './CobrosCta'
+import DemoCta from '@/components/landing/DemoCta'
 import { getPlanes } from '@/lib/planes'
 import {
   IconChart, IconShare, IconCalendarGreen, IconWallet,
@@ -385,7 +386,10 @@ export default async function CobrosDeudaPage() {
                 Cobrá lo que corresponde, <em className="serif-it" style={{ color: 'var(--coral)' }}>sin llevar la cuenta a mano.</em>
               </h2>
               <p className="nutri-cta-lead">Empezá con 21 días gratis y ordená tus cobros desde hoy.</p>
-              <CobrosCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</CobrosCta>
+              <div className="nutri-cta-row" style={{ justifyContent: 'center' }}>
+                <CobrosCta source="cta_final" className="btn btn-coral btn-lg">Probar 21 días gratis</CobrosCta>
+                <DemoCta location="cta_final" className="btn btn-lg btn-demo" />
+              </div>
             </div>
           </div>
         </section>

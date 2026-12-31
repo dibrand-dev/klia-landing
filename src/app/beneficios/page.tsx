@@ -3,6 +3,7 @@ import React from 'react';
 import Nav from '@/components/landing/Nav';
 import Footer from '@/components/landing/Footer';
 import { Icons, type IconName } from '@/components/Icons';
+import DemoCta from '@/components/landing/DemoCta';
 import './beneficios.css';
 
 export const metadata: Metadata = {
@@ -323,9 +324,7 @@ function BenefCTA() {
             <a href="https://app.klia.com.ar/registro" className="btn btn-coral btn-lg">
               Empezar gratis <Icons.Arrow size={14} />
             </a>
-            <a href="/precios" className="btn btn-ghost-light btn-lg">
-              Ver planes
-            </a>
+            <DemoCta location="cta_final" className="btn btn-ghost-light btn-lg" />
           </div>
         </div>
       </div>

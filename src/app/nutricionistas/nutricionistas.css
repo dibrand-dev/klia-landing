@@ -123,6 +123,7 @@
 }
 .nutri-cta-title { margin: 0; font-family: var(--font-geist), system-ui, sans-serif; font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; font-weight: 600; letter-spacing: -.025em; color: #fff; max-width: 760px; height: auto; }
 .nutri-cta-lead { margin: 0; font-family: var(--font-inter), system-ui, sans-serif; font-size: 18px; line-height: 1.5; color: rgba(255, 255, 255, .75); max-width: 560px; }
+.nutri-cta .btn-demo { background: rgba(255, 255, 255, .1); color: #fff; border: 1px solid rgba(255, 255, 255, .2); backdrop-filter: blur(8px); }
 
 /* ── Responsive ── */
 @media (max-width: 760px) {

@@ -1,4 +1,5 @@
 import { ArrowRight } from '@/components/ui/Icons'
+import DemoCta from './DemoCta'
 
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'https://app.klia.com.ar'
 
@@ -47,10 +48,8 @@ export default function CTAFinal() {
                 <a href={`${APP_URL}/registro`} className="btn btn-coral btn-lg">
                   Empezar gratis <ArrowRight size={16} />
                 </a>
-                <a
-                  href="https://wa.me/5491165939115"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <DemoCta
+                  location="cta_final"
                   className="btn btn-lg"
                   style={{
                     background: 'rgba(255,255,255,.1)',
@@ -58,9 +57,7 @@ export default function CTAFinal() {
                     border: '1px solid rgba(255,255,255,.2)',
                     backdropFilter: 'blur(8px)',
                   }}
-                >
-                  Hablar con ventas
-                </a>
+                />
               </div>
             </div>
 

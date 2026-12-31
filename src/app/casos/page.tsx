@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Nav from '@/components/landing/Nav'
 import Footer from '@/components/landing/Footer'
 import { Icons } from '@/components/Icons'
+import DemoCta from '@/components/landing/DemoCta'
 import './casos.css'
 
 export const metadata: Metadata = {
@@ -336,9 +337,7 @@ function CasosCTA() {
             <a href="https://app.klia.com.ar/registro" className="btn btn-coral btn-lg">
               Empezar gratis <Icons.Arrow size={16} />
             </a>
-            <a href="/precios" className="casos-btn-ghost-light">
-              Ver planes
-            </a>
+            <DemoCta location="cta_final" className="casos-btn-ghost-light" />
           </div>
         </div>
       </div>
