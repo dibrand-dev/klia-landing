@@ -35,8 +35,8 @@ export default function RegisterForm() {
       setError('Las contraseñas no coinciden.')
       return
     }
-    if (form.password.length < 8) {
-      setError('La contraseña debe tener al menos 8 caracteres.')
+    if (!/^(?=.*[A-Z])(?=.*\d).{8,}$/.test(form.password)) {
+      setError('La contraseña debe tener al menos 8 caracteres, una mayúscula y un número.')
       return
     }
 
@@ -74,6 +74,7 @@ export default function RegisterForm() {
       }
 
       track('sign_up', { form_source: 'register_form', reason: undefined })
+      if (typeof window.fbq === 'function') window.fbq('track', 'Lead')
       setSuccess(true)
     } catch {
       track('sign_up_failed', { form_source: 'register_form', reason: 'unknown_error' })

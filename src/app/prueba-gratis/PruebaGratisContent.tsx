@@ -229,8 +229,8 @@ function RegistroForm() {
       setError('Completá todos los campos requeridos')
       return
     }
-    if (form.password.length < 8) {
-      setError('La contraseña debe tener al menos 8 caracteres')
+    if (!/^(?=.*[A-Z])(?=.*\d).{8,}$/.test(form.password)) {
+      setError('La contraseña debe tener al menos 8 caracteres, una mayúscula y un número')
       return
     }
     if (!terms) {
@@ -265,6 +265,7 @@ function RegistroForm() {
         return
       }
       track('sign_up', { form_source: 'prueba_gratis', reason: undefined })
+      if (typeof window.fbq === 'function') window.fbq('track', 'Lead')
       setSuccess(true)
     } catch {
       track('sign_up_failed', { form_source: 'prueba_gratis', reason: 'unknown_error' })

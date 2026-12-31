@@ -1,12 +1,22 @@
 'use client'
 
+import { useEffect, useState } from 'react'
 import { usePathname } from 'next/navigation'
 
 // GTM y Meta Pixel no deben cargar en /chat-soporte (página aislada para embeberse por iframe)
 const EXCLUDED_ROUTES = ['/chat-soporte']
 
+function useMetaPixelAllowed() {
+  const [allowed, setAllowed] = useState(false)
+  useEffect(() => {
+    setAllowed(window.location.hostname.endsWith('klia.com.ar'))
+  }, [])
+  return allowed
+}
+
 export function AnalyticsHead() {
   const pathname = usePathname()
+  const metaPixelAllowed = useMetaPixelAllowed()
   if (EXCLUDED_ROUTES.includes(pathname)) return null
 
   return (
@@ -21,16 +31,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-NRJKS2G7');`,
         }}
       />
-      {/* Meta Pixel */}
-      <script
-        dangerouslySetInnerHTML={{
-          __html: `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1330774269119331');fbq('track','PageView');`,
-        }}
-      />
-      <noscript>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img height="1" width="1" style={{ display: 'none' }} src="https://www.facebook.com/tr?id=1330774269119331&ev=PageView&noscript=1" alt="" />
-      </noscript>
+      {/* Meta Pixel — solo en hosts klia.com.ar (no en previews de Vercel ni localhost) */}
+      {metaPixelAllowed && (
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1330774269119331');fbq('track','PageView');`,
+          }}
+        />
+      )}
     </>
   )
 }
