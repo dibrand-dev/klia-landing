@@ -539,6 +539,7 @@ function AuthSplitInner({ defaultMode = 'login', testimonio }: { defaultMode?: '
       }
 
       track('sign_up', { form_source: 'auth_split', reason: undefined })
+      if (typeof window.fbq === 'function') window.fbq('track', 'Lead')
       setSuccess(true)
     } catch {
       track('sign_up_failed', { form_source: 'auth_split', reason: 'unknown_error' })
