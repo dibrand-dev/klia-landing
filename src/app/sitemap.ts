@@ -161,6 +161,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'weekly',
       priority: 0.7,
     },
+    {
+      url: 'https://www.klia.com.ar/demo',
+      lastModified: new Date('2027-01-01'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
     ...webinarEntries,
   ]
 }

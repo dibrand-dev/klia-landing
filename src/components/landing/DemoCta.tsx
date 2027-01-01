@@ -2,7 +2,7 @@
 
 import { track } from '@/lib/analytics'
 
-const DEMO_URL = 'https://calendar.app.google/wPQSGPbnAfU1UtCLA'
+const DEMO_URL = 'https://calendar.app.google/9zn6X1GJUtoepJpr9'
 
 export default function DemoCta({ location, className, style }: {
   location: string

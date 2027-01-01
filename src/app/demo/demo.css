@@ -1,0 +1,66 @@
+.demo-page .btn-demo {
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.demo-page .btn-demo:hover {
+  transform: translateY(-2px);
+}
+
+.demo-page .hook {
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+.demo-page .hook:hover {
+  transform: translateY(-3px);
+  border-color: #6FC8ED;
+  box-shadow: 0 18px 40px -22px rgba(14, 20, 48, .25);
+}
+
+.demo-page details {
+  border-top: 1px solid var(--line);
+}
+.demo-page details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.demo-page summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 0;
+  font-family: var(--font-geist), system-ui, sans-serif;
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.demo-page summary::-webkit-details-marker {
+  display: none;
+}
+.demo-page summary::after {
+  content: "+";
+  flex: 0 0 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: var(--klia-100);
+  color: var(--klia);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 500;
+}
+.demo-page details[open] summary::after {
+  content: "\2013";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .demo-page .btn-demo,
+  .demo-page .hook {
+    transition: none;
+  }
+  .demo-page .btn-demo:hover,
+  .demo-page .hook:hover {
+    transform: none;
+  }
+}
