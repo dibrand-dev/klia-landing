@@ -125,8 +125,9 @@ Production: https://www.klia.com.ar
 - /api/revalidate también revalida /webinar y /webinar/[slug]
 
 ## Ultimos cambios
-_Actualizado el 2026-12-31_
+_Actualizado el 2027-01-01_
 
 ```
-066f85c feat: botón Agendar una demo en landing
+1fb300b fix: el píxel de Meta no se ejecutaba por gatearlo desde React
+9d2f971 feat: evento fbq Lead en alta exitosa, validación de contraseña y píxel solo en klia.com.ar
 ```
