@@ -125,9 +125,11 @@ Production: https://www.klia.com.ar
 - /api/revalidate también revalida /webinar y /webinar/[slug]
 
 ## Ultimos cambios
-_Actualizado el 2027-01-01_
+_Actualizado el 2027-01-02_
 
 ```
-1fb300b fix: el píxel de Meta no se ejecutaba por gatearlo desde React
-9d2f971 feat: evento fbq Lead en alta exitosa, validación de contraseña y píxel solo en klia.com.ar
+32a35d9 fix: usar el footer del sitio en /demo en vez del footer propio del diseño
+15f3bed feat: página /demo con demo guiada y agendamiento
+34f5b6b feat: disparar evento Lead del Meta Pixel en el alta por email de AuthSplit
+bacf10d docs: CLAUDE.md - commits del dia 2027-01-01
 ```
