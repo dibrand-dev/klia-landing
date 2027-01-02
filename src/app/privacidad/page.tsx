@@ -11,6 +11,7 @@ const PRIVACY_SECTIONS = [
   { id: 'google', num: '03', title: 'Uso de datos y Google API' },
   { id: 'seguridad', num: '04', title: 'Seguridad y almacenamiento' },
   { id: 'subprocesadores', num: '04b', title: 'Subprocesadores y transferencias' },
+  { id: 'cookies', num: '04c', title: 'Cookies, analítica y publicidad' },
   { id: 'ia', num: '05', title: 'Procesamiento con IA' },
   { id: 'derechos', num: '06', title: 'Derechos del usuario (Ley 25.326)' },
 ]
@@ -97,8 +98,8 @@ export default function PrivacidadPage() {
               Cómo cuidamos los datos clínicos de tus pacientes y los tuyos. Sin trucos, sin venta a terceros, con cifrado a nivel base de datos.
             </p>
             <div className="terms-hero-meta">
-              <span>Versión<strong>v2.1</strong></span>
-              <span>Vigente desde<strong>25 de noviembre 2026</strong></span>
+              <span>Versión<strong>v2.2</strong></span>
+              <span>Vigente desde<strong>2 de enero 2027</strong></span>
               <span>Ley aplicable<strong>25.326 · Argentina</strong></span>
             </div>
           </div>
@@ -345,12 +346,40 @@ export default function PrivacidadPage() {
                   <li><strong>Supabase Inc.</strong> (Estados Unidos) — almacenamiento de base de datos y archivos. Política: <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">supabase.com/privacy</a></li>
                   <li><strong>Vercel Inc.</strong> (Estados Unidos) — infraestructura de hosting y CDN. Política: <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">vercel.com/legal/privacy-policy</a></li>
                   <li><strong>Brevo SAS</strong> (Francia / Unión Europea) — envío de emails transaccionales. Política: <a href="https://www.brevo.com/legal/privacypolicy" target="_blank" rel="noopener noreferrer">brevo.com/legal/privacypolicy</a></li>
-                  <li><strong>Google LLC</strong> (Estados Unidos) — autenticación OAuth y sincronización de calendario. Política: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+                  <li><strong>Google LLC</strong> (Estados Unidos) — autenticación OAuth, sincronización de calendario, y analítica y publicidad (Google Tag Manager, Google Analytics). Política: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
                   <li><strong>Mercado Pago S.A.</strong> (Argentina / Brasil) — procesamiento de pagos. Política: <a href="https://www.mercadopago.com.ar/privacidad" target="_blank" rel="noopener noreferrer">mercadopago.com.ar/privacidad</a></li>
-                  <li><strong>Meta Platforms, Inc.</strong> (Estados Unidos) — envío de recordatorios de turnos vía WhatsApp Business. Política: <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">whatsapp.com/legal/privacy-policy</a></li>
+                  <li><strong>Meta Platforms, Inc.</strong> (Estados Unidos) — analítica y publicidad (Meta Pixel). Política: <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener noreferrer">facebook.com/privacy/policy</a>; y envío de recordatorios de turnos vía WhatsApp Business. Política: <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">whatsapp.com/legal/privacy-policy</a></li>
                 </ul>
                 <p>
                   Estas transferencias se realizan conforme al artículo 12 de la Ley 25.326, hacia países u organismos con niveles de protección adecuados.
+                </p>
+              </Section>
+
+              <Section id="cookies" num="04c" title="Cookies, analítica y publicidad">
+                <p>
+                  Usamos cookies y tecnologías similares para medir el uso del sitio y la efectividad de nuestra publicidad.
+                </p>
+
+                <h3>Google Tag Manager y Google Analytics</h3>
+                <p>
+                  Registran páginas visitadas, origen del tráfico y datos del dispositivo, asociados a un identificador de cookie.
+                </p>
+
+                <h3>Meta Pixel</h3>
+                <p>
+                  En este sitio registra las visitas, el envío del formulario de alta y los contactos desde la página de demo. Meta recibe datos como dirección IP, navegador, URL visitada e identificadores de cookies, y puede asociarlos a tu cuenta de Facebook o Instagram para medir y mostrarte anuncios.
+                </p>
+
+                <p>
+                  Nuestro código no incluye en esos eventos tu nombre, email ni contraseña, ni datos de pacientes.
+                </p>
+
+                <p>
+                  Google y Meta pueden procesar estos datos fuera de Argentina.
+                </p>
+
+                <p>
+                  Podés bloquear las cookies desde tu navegador y ajustar tus preferencias de anuncios en tu cuenta de Google o de Meta. Eso no impide registrarte ni usar Klia.
                 </p>
               </Section>
 
@@ -415,7 +444,7 @@ export default function PrivacidadPage() {
               </Section>
 
               <div className="terms-doc-foot">
-                <div>Versión 2.1 · Vigente desde 25/11/2026</div>
+                <div>Versión 2.2 · Vigente desde 02/01/2027</div>
                 <div>¿Dudas? Escribinos a <a href="mailto:legal@klia.com.ar">legal@klia.com.ar</a></div>
               </div>
             </article>
